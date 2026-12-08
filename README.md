@@ -1,4 +1,4 @@
-# Personal task planner
+# 🗓️ Personal task planner
 
 ## 📋 Описание
 
